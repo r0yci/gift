@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Gift Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            padding: 50px;
+        }
+        .card {
+            background: linear-gradient(145deg, #e6e6e6, #ffffff);
+            border-radius: 15px;
+            box-shadow: 5px 5px 15px #a6a6a6,
+                        -5px -5px 15px #ffffff;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .question {
+            margin: 20px 0;
+            font-size: 18px;
+        }
+        .answer {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>🎉 Happy Birthday! 🎉</h1>
+        <div class="question">What is your favorite color?</div>
+        <button onclick="showAnswer('blue')">Blue</button>
+        <button onclick="showAnswer('red')">Red</button>
+        <button onclick="showAnswer('green')">Green</button>
+        <div class="answer" id="answer" style="display:none;"></div>
+    </div>
+    <script>
+        function showAnswer(color) {
+            const answerDiv = document.getElementById('answer');
+            answerDiv.style.display = 'block';
+            answerDiv.innerHTML = `Your favorite color is <strong>${color}</strong>.`;
+        }
+    </script>
+</body>
+</html>
